@@ -1,0 +1,25 @@
+# 一模型一镜像：每个模型单独 pin 自己的 torch / basicsr / facexlib 版本，
+# 只通过对象存储交换文件，避免四个模型的依赖互相污染。
+FROM nvidia/cuda:12.1.1-cudnn8-runtime-ubuntu22.04
+
+ARG MODEL_DEPS=""
+ENV DEBIAN_FRONTEND=noninteractive PYTHONUNBUFFERED=1 PIP_NO_CACHE_DIR=1
+WORKDIR /app
+
+RUN apt-get update \
+    && apt-get install -y --no-install-recommends python3.11 python3-pip libgl1 libglib2.0-0 \
+    && ln -sf /usr/bin/python3.11 /usr/local/bin/python \
+    && rm -rf /var/lib/apt/lists/*
+
+COPY requirements.txt /tmp/requirements.txt
+RUN python -m pip install --upgrade pip \
+    && python -m pip install -r /tmp/requirements.txt \
+    && python -m pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121
+
+RUN if [ -n "$MODEL_DEPS" ]; then python -m pip install $MODEL_DEPS; fi
+
+COPY backend /app/backend
+COPY models /app/models
+ENV PYTHONPATH=/app/backend PHOTO_DATA=/data PHOTO_REAL=1
+
+CMD ["python", "-m", "app.worker", "--stages", "inpaint"]

@@ -1,0 +1,66 @@
+{
+  "checkpoint": "outputs_v4\\best_model.pth",
+  "checkpoint_epoch": 285,
+  "checkpoint_source": "raw",
+  "dataset": "val_1000",
+  "num_samples": 1000,
+  "correct": 929,
+  "val_acc": 0.929,
+  "ci95_low": 0.9114,
+  "ci95_high": 0.9433,
+  "val_acc_tta": 0.928,
+  "ci95_tta_low": 0.9103,
+  "ci95_tta_high": 0.9424,
+  "per_class": [
+    {
+      "class_name": "airplane",
+      "num": 100,
+      "accuracy": 0.92
+    },
+    {
+      "class_name": "automobile",
+      "num": 100,
+      "accuracy": 0.98
+    },
+    {
+      "class_name": "bird",
+      "num": 100,
+      "accuracy": 0.89
+    },
+    {
+      "class_name": "cat",
+      "num": 100,
+      "accuracy": 0.86
+    },
+    {
+      "class_name": "deer",
+      "num": 100,
+      "accuracy": 0.95
+    },
+    {
+      "class_name": "dog",
+      "num": 100,
+      "accuracy": 0.92
+    },
+    {
+      "class_name": "frog",
+      "num": 100,
+      "accuracy": 0.94
+    },
+    {
+      "class_name": "horse",
+      "num": 100,
+      "accuracy": 0.95
+    },
+    {
+      "class_name": "ship",
+      "num": 100,
+      "accuracy": 0.94
+    },
+    {
+      "class_name": "truck",
+      "num": 100,
+      "accuracy": 0.94
+    }
+  ]
+}

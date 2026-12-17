@@ -1,0 +1,555 @@
+{
+  "rows": [
+    {
+      "psnr": 17.336,
+      "ssim": 0.8921,
+      "de00_mean": 23.588,
+      "de00_p95": 40.976,
+      "colorfulness": 0.1793,
+      "washout": 0.1173,
+      "image": "synthetic_0",
+      "variant": "full",
+      "timing_sec": {
+        "preprocess": 0.031,
+        "inpaint": 0.9,
+        "sr": 4.582,
+        "colorize": 2.309,
+        "composite": 0.103,
+        "face": 0.061,
+        "post": 0.101
+      },
+      "cache_hits": {
+        "preprocess": true,
+        "inpaint": true,
+        "sr": true,
+        "colorize": true,
+        "composite": true,
+        "face": true,
+        "post": true
+      },
+      "identity_sim": {
+        "n": 0
+      },
+      "hint_locality": {
+        "de00_max": 12.917,
+        "de00_mean": 1.628,
+        "outside_ratio_gt2": 0.0591
+      },
+      "semantic": {
+        "flagged": 159,
+        "near": 76,
+        "wrong_patches": 675,
+        "precision": 0.925,
+        "recall": 0.218,
+        "precision_with_near": 0.94,
+        "recall_with_near": 0.327
+      }
+    },
+    {
+      "psnr": 17.336,
+      "ssim": 0.8921,
+      "de00_mean": 23.588,
+      "de00_p95": 40.976,
+      "colorfulness": 0.1793,
+      "washout": 0.1173,
+      "image": "synthetic_0",
+      "variant": "no_face",
+      "timing_sec": {
+        "preprocess": 0.02,
+        "inpaint": 0.647,
+        "sr": 4.509,
+        "colorize": 1.963,
+        "composite": 0.072,
+        "face": 0.051,
+        "post": 0.096
+      },
+      "cache_hits": {
+        "preprocess": true,
+        "inpaint": true,
+        "sr": true,
+        "colorize": true,
+        "composite": true,
+        "face": true,
+        "post": true
+      },
+      "identity_sim": {
+        "n": 0
+      }
+    },
+    {
+      "psnr": 17.336,
+      "ssim": 0.8921,
+      "de00_mean": 23.588,
+      "de00_p95": 40.976,
+      "colorfulness": 0.1793,
+      "washout": 0.1173,
+      "image": "synthetic_0",
+      "variant": "no_post",
+      "timing_sec": {
+        "preprocess": 0.02,
+        "inpaint": 0.213,
+        "sr": 4.486,
+        "colorize": 1.885,
+        "composite": 0.075,
+        "face": 0.042,
+        "post": 0.1
+      },
+      "cache_hits": {
+        "preprocess": true,
+        "inpaint": true,
+        "sr": true,
+        "colorize": true,
+        "composite": true,
+        "face": true,
+        "post": true
+      },
+      "identity_sim": {
+        "n": 0
+      }
+    },
+    {
+      "psnr": 17.433,
+      "ssim": 0.9082,
+      "de00_mean": 23.435,
+      "de00_p95": 40.852,
+      "colorfulness": 0.1805,
+      "washout": 0.1173,
+      "image": "synthetic_0",
+      "variant": "sr_first",
+      "timing_sec": {
+        "preprocess": 0.019,
+        "sr": 4.415,
+        "inpaint": 0.787,
+        "colorize": 2.074,
+        "composite": 0.089,
+        "face": 0.05,
+        "post": 0.098
+      },
+      "cache_hits": {
+        "preprocess": true,
+        "sr": true,
+        "inpaint": true,
+        "colorize": true,
+        "composite": true,
+        "face": true,
+        "post": true
+      },
+      "identity_sim": {
+        "n": 0
+      }
+    },
+    {
+      "psnr": 16.972,
+      "ssim": 0.8903,
+      "de00_mean": 24.15,
+      "de00_p95": 42.459,
+      "colorfulness": 0.1955,
+      "washout": 0.0668,
+      "image": "synthetic_0",
+      "variant": "lama_last",
+      "timing_sec": {
+        "preprocess": 0.025,
+        "sr": 4.41,
+        "colorize": 1.932,
+        "composite": 0.072,
+        "face": 0.04,
+        "inpaint": 0.772,
+        "post": 0.093
+      },
+      "cache_hits": {
+        "preprocess": true,
+        "sr": true,
+        "colorize": true,
+        "composite": true,
+        "face": true,
+        "inpaint": true,
+        "post": true
+      },
+      "identity_sim": {
+        "n": 0
+      }
+    },
+    {
+      "psnr": 17.336,
+      "ssim": 0.8921,
+      "de00_mean": 23.588,
+      "de00_p95": 40.976,
+      "colorfulness": 0.1793,
+      "washout": 0.1173,
+      "image": "synthetic_0",
+      "variant": "hue_single",
+      "timing_sec": {
+        "preprocess": 0.046,
+        "inpaint": 0.224,
+        "sr": 4.496,
+        "colorize": 1.993,
+        "composite": 0.087,
+        "face": 0.052,
+        "post": 0.092
+      },
+      "cache_hits": {
+        "preprocess": true,
+        "inpaint": true,
+        "sr": true,
+        "colorize": true,
+        "composite": true,
+        "face": true,
+        "post": true
+      },
+      "identity_sim": {
+        "n": 0
+      }
+    },
+    {
+      "psnr": 16.544,
+      "ssim": 0.8863,
+      "de00_mean": 24.694,
+      "de00_p95": 39.17,
+      "colorfulness": 0.189,
+      "washout": 0.0435,
+      "image": "synthetic_1",
+      "variant": "full",
+      "timing_sec": {
+        "preprocess": 0.033,
+        "inpaint": 0.236,
+        "sr": 4.618,
+        "colorize": 1.92,
+        "composite": 0.078,
+        "face": 0.056,
+        "post": 0.094
+      },
+      "cache_hits": {
+        "preprocess": true,
+        "inpaint": true,
+        "sr": true,
+        "colorize": true,
+        "composite": true,
+        "face": true,
+        "post": true
+      },
+      "identity_sim": {
+        "n": 0
+      },
+      "hint_locality": {
+        "de00_max": 23.409,
+        "de00_mean": 3.006,
+        "outside_ratio_gt2": 0.3392
+      },
+      "semantic": {
+        "flagged": 98,
+        "near": 65,
+        "wrong_patches": 732,
+        "precision": 0.99,
+        "recall": 0.133,
+        "precision_with_near": 0.988,
+        "recall_with_near": 0.22
+      }
+    },
+    {
+      "psnr": 16.544,
+      "ssim": 0.8863,
+      "de00_mean": 24.694,
+      "de00_p95": 39.17,
+      "colorfulness": 0.189,
+      "washout": 0.0435,
+      "image": "synthetic_1",
+      "variant": "no_face",
+      "timing_sec": {
+        "preprocess": 0.02,
+        "inpaint": 0.225,
+        "sr": 4.538,
+        "colorize": 1.918,
+        "composite": 0.068,
+        "face": 0.052,
+        "post": 0.095
+      },
+      "cache_hits": {
+        "preprocess": true,
+        "inpaint": true,
+        "sr": true,
+        "colorize": true,
+        "composite": true,
+        "face": true,
+        "post": true
+      },
+      "identity_sim": {
+        "n": 0
+      }
+    },
+    {
+      "psnr": 16.544,
+      "ssim": 0.8863,
+      "de00_mean": 24.694,
+      "de00_p95": 39.17,
+      "colorfulness": 0.189,
+      "washout": 0.0435,
+      "image": "synthetic_1",
+      "variant": "no_post",
+      "timing_sec": {
+        "preprocess": 0.021,
+        "inpaint": 0.221,
+        "sr": 4.587,
+        "colorize": 1.891,
+        "composite": 0.066,
+        "face": 0.043,
+        "post": 0.1
+      },
+      "cache_hits": {
+        "preprocess": true,
+        "inpaint": true,
+        "sr": true,
+        "colorize": true,
+        "composite": true,
+        "face": true,
+        "post": true
+      },
+      "identity_sim": {
+        "n": 0
+      }
+    },
+    {
+      "psnr": 16.656,
+      "ssim": 0.9002,
+      "de00_mean": 24.526,
+      "de00_p95": 39.069,
+      "colorfulness": 0.1901,
+      "washout": 0.0438,
+      "image": "synthetic_1",
+      "variant": "sr_first",
+      "timing_sec": {
+        "preprocess": 0.021,
+        "sr": 4.665,
+        "inpaint": 0.905,
+        "colorize": 1.98,
+        "composite": 0.125,
+        "face": 0.06,
+        "post": 0.096
+      },
+      "cache_hits": {
+        "preprocess": true,
+        "sr": true,
+        "inpaint": true,
+        "colorize": true,
+        "composite": true,
+        "face": true,
+        "post": true
+      },
+      "identity_sim": {
+        "n": 0
+      }
+    },
+    {
+      "psnr": 15.934,
+      "ssim": 0.8808,
+      "de00_mean": 25.659,
+      "de00_p95": 40.681,
+      "colorfulness": 0.2207,
+      "washout": 0.0101,
+      "image": "synthetic_1",
+      "variant": "lama_last",
+      "timing_sec": {
+        "preprocess": 0.025,
+        "sr": 4.513,
+        "colorize": 1.922,
+        "composite": 0.096,
+        "face": 0.043,
+        "inpaint": 0.814,
+        "post": 0.099
+      },
+      "cache_hits": {
+        "preprocess": true,
+        "sr": true,
+        "colorize": true,
+        "composite": true,
+        "face": true,
+        "inpaint": true,
+        "post": true
+      },
+      "identity_sim": {
+        "n": 0
+      }
+    },
+    {
+      "psnr": 16.544,
+      "ssim": 0.8863,
+      "de00_mean": 24.694,
+      "de00_p95": 39.17,
+      "colorfulness": 0.189,
+      "washout": 0.0435,
+      "image": "synthetic_1",
+      "variant": "hue_single",
+      "timing_sec": {
+        "preprocess": 0.026,
+        "inpaint": 0.217,
+        "sr": 4.569,
+        "colorize": 1.911,
+        "composite": 0.081,
+        "face": 0.057,
+        "post": 0.099
+      },
+      "cache_hits": {
+        "preprocess": true,
+        "inpaint": true,
+        "sr": true,
+        "colorize": true,
+        "composite": true,
+        "face": true,
+        "post": true
+      },
+      "identity_sim": {
+        "n": 0
+      }
+    }
+  ],
+  "summary": {
+    "seed": 11,
+    "gt_chroma_median": 24.0,
+    "param_hash": "865899920492929e",
+    "adapters": {
+      "inpaint": "real|inpaint|lama-real|7ba7aa7ac37a4d41",
+      "colorize": "real|ddcolor-imgnet|ddcolor-real|17c460d7e55b32a5",
+      "sr": "real|realesrgan-x4plus|realesrgan-real|4fa0d38905f75ac0",
+      "face": "real|gfpgan-v1.4|gfpgan-real|e2cd4703ab14f4d0"
+    },
+    "per_variant": {
+      "full": {
+        "timing_mean_sec": {
+          "preprocess": 0.032,
+          "inpaint": 0.568,
+          "sr": 4.6,
+          "colorize": 2.115,
+          "composite": 0.091,
+          "face": 0.058,
+          "post": 0.098
+        },
+        "cache_hit_rate": {
+          "preprocess": 1.0,
+          "inpaint": 1.0,
+          "sr": 1.0,
+          "colorize": 1.0,
+          "composite": 1.0,
+          "face": 1.0,
+          "post": 1.0
+        },
+        "identity_sim": {
+          "n": 0
+        }
+      },
+      "no_face": {
+        "timing_mean_sec": {
+          "preprocess": 0.02,
+          "inpaint": 0.436,
+          "sr": 4.523,
+          "colorize": 1.941,
+          "composite": 0.07,
+          "face": 0.051,
+          "post": 0.095
+        },
+        "cache_hit_rate": {
+          "preprocess": 1.0,
+          "inpaint": 1.0,
+          "sr": 1.0,
+          "colorize": 1.0,
+          "composite": 1.0,
+          "face": 1.0,
+          "post": 1.0
+        },
+        "identity_sim": {
+          "n": 0
+        }
+      },
+      "no_post": {
+        "timing_mean_sec": {
+          "preprocess": 0.02,
+          "inpaint": 0.217,
+          "sr": 4.537,
+          "colorize": 1.888,
+          "composite": 0.071,
+          "face": 0.043,
+          "post": 0.1
+        },
+        "cache_hit_rate": {
+          "preprocess": 1.0,
+          "inpaint": 1.0,
+          "sr": 1.0,
+          "colorize": 1.0,
+          "composite": 1.0,
+          "face": 1.0,
+          "post": 1.0
+        },
+        "identity_sim": {
+          "n": 0
+        }
+      },
+      "sr_first": {
+        "timing_mean_sec": {
+          "preprocess": 0.02,
+          "sr": 4.54,
+          "inpaint": 0.846,
+          "colorize": 2.027,
+          "composite": 0.107,
+          "face": 0.055,
+          "post": 0.097
+        },
+        "cache_hit_rate": {
+          "preprocess": 1.0,
+          "sr": 1.0,
+          "inpaint": 1.0,
+          "colorize": 1.0,
+          "composite": 1.0,
+          "face": 1.0,
+          "post": 1.0
+        },
+        "identity_sim": {
+          "n": 0
+        }
+      },
+      "lama_last": {
+        "timing_mean_sec": {
+          "preprocess": 0.025,
+          "sr": 4.462,
+          "colorize": 1.927,
+          "composite": 0.084,
+          "face": 0.041,
+          "inpaint": 0.793,
+          "post": 0.096
+        },
+        "cache_hit_rate": {
+          "preprocess": 1.0,
+          "sr": 1.0,
+          "colorize": 1.0,
+          "composite": 1.0,
+          "face": 1.0,
+          "inpaint": 1.0,
+          "post": 1.0
+        },
+        "identity_sim": {
+          "n": 0
+        }
+      },
+      "hue_single": {
+        "timing_mean_sec": {
+          "preprocess": 0.036,
+          "inpaint": 0.221,
+          "sr": 4.532,
+          "colorize": 1.952,
+          "composite": 0.084,
+          "face": 0.055,
+          "post": 0.096
+        },
+        "cache_hit_rate": {
+          "preprocess": 1.0,
+          "inpaint": 1.0,
+          "sr": 1.0,
+          "colorize": 1.0,
+          "composite": 1.0,
+          "face": 1.0,
+          "post": 1.0
+        },
+        "identity_sim": {
+          "n": 0
+        }
+      }
+    }
+  }
+}

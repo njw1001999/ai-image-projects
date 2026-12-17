@@ -1,0 +1,28 @@
+max_side=480  sym_point=0.5 min_pass=0.55 min_sym=0.72 min_run=0.15
+pos_old before                 n=2 ratio=11.65%  best: span=336 (0.99) rms=1.69 pass=0.86 run=0.52 sym=0.94
+pos_old crack_school           n=1 ratio=2.23%  best: span=122 (0.34) rms=1.95 pass=0.73 run=0.36 sym=0.80
+pos_old crack_lindt            n=0 ratio=0.00%
+pos_old crack_paphian          n=0 ratio=0.00%
+pos_old crack_plate            n=0 ratio=0.00%
+pos_old crack_acsinte          n=0 ratio=0.00%
+pos_new slv_cr001027           n=0 ratio=0.00%
+pos_new slv_cr004188           n=0 ratio=0.00%
+pos_new slv_cr004221           n=0 ratio=0.00%
+pos_new slv_cr004230           n=0 ratio=0.00%
+pos_new slv_cr004249           n=0 ratio=0.00%
+pos_new slv_cr004259           n=0 ratio=0.00%
+pos_new slv_cr004266           n=0 ratio=0.00%
+pos_new slv_cr004271           n=0 ratio=0.00%
+pos_new slv_cr004272           n=0 ratio=0.00%
+pos_new rct_bibelots_crack     n=2 ratio=9.59%  best: span=166 (0.45) rms=0.80 pass=0.94 run=0.79 sym=0.95
+neg     vilma                  n=0 ratio=0.00%
+neg     hessling               n=0 ratio=0.00%
+neg     t1                     n=0 ratio=0.00%
+neg     c1                     n=0 ratio=0.00%
+neg     c2                     n=0 ratio=0.00%
+neg     c3                     n=0 ratio=0.00%
+neg     c4                     n=0 ratio=0.00%
+neg     c5                     n=0 ratio=0.00%
+neg     c6                     n=0 ratio=0.00%
+neg     old                    n=0 ratio=0.00%
+neg     old_1024               n=1 ratio=2.64%  best: span=164 (0.34) rms=1.32 pass=0.75 run=0.37 sym=0.76

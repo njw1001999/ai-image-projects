@@ -1,0 +1,38 @@
+{
+  "caliber": "assignment-10k",
+  "title": "CIFAR-10 课程作业口径",
+  "train_size": 10000,
+  "val_size": 1000,
+  "holdout_size": 9000,
+  "headline": {
+    "name": "集成 v2+v3+v4",
+    "val_acc": 0.929,
+    "val_ci": [0.9114, 0.9433],
+    "holdout_acc": 0.9148,
+    "holdout_ci": [0.9088, 0.9204],
+    "holdout_tta": 0.9158
+  },
+  "demo_model": {
+    "name": "v4 WRN-16-8",
+    "ckpt": "outputs_v4/best_model.pth",
+    "params_m": 10.96,
+    "val_acc": 0.929,
+    "val_ci": [0.9114, 0.9433],
+    "holdout_acc": 0.9126,
+    "holdout_ci": [0.9065, 0.9182],
+    "holdout_tta": 0.9164,
+    "tta_ci": [0.9105, 0.922]
+  },
+  "baseline_v1": {
+    "name": "v1 WRN-16-4",
+    "val_acc": 0.916,
+    "val_ci": [0.8972, 0.9316],
+    "holdout_acc": 0.8947,
+    "holdout_ci": [0.8882, 0.9008]
+  },
+  "noise_note": "验证集 1000 张的 95% CI 约 ±1.7 点；EMA 与 TTA 各变体之间 0.2–0.4 点的差异均落在 CI 内，按噪声处理，不解读为真实提升。",
+  "appendix": {
+    "full_50k": {"holdout_acc": 0.9551, "holdout_ci": [0.9506, 0.9592]},
+    "deploy_int8": {"size_mb": 2.82, "acc": 0.9549, "note": "待精度定型后再正式启用"}
+  }
+}

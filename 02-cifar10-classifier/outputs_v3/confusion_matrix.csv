@@ -1,0 +1,11 @@
+﻿true\pred,airplane,automobile,bird,cat,deer,dog,frog,horse,ship,truck
+airplane,91,1,0,1,1,0,0,0,6,0
+automobile,2,97,0,1,0,0,0,0,0,0
+bird,4,0,85,3,0,2,5,0,1,0
+cat,0,0,0,83,3,10,1,3,0,0
+deer,1,0,2,3,93,0,1,0,0,0
+dog,0,2,2,3,0,91,1,1,0,0
+frog,1,0,1,3,0,1,94,0,0,0
+horse,0,0,0,1,2,2,0,95,0,0
+ship,4,0,0,0,0,0,1,0,94,1
+truck,2,2,0,0,0,0,0,0,0,96

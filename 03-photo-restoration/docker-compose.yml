@@ -1,0 +1,129 @@
+name: photo-restore
+
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: photo
+      POSTGRES_PASSWORD: photo
+      POSTGRES_DB: photo
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U photo"]
+      interval: 5s
+      retries: 10
+
+  api:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.api
+    environment:
+      PHOTO_DB_URL: postgresql://photo:photo@db:5432/photo
+      PHOTO_DATA: /data
+    volumes:
+      - artifacts:/data
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "8000:8000"
+
+  worker-cpu:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.api
+    command: ["python", "-m", "app.worker", "--stages", "preprocess,composite,post"]
+    environment:
+      PHOTO_DB_URL: postgresql://photo:photo@db:5432/photo
+      PHOTO_DATA: /data
+    volumes:
+      - artifacts:/data
+    depends_on:
+      - api
+
+  # 下面四个 worker 共用同一块 GPU：靠 gpu.lock / pg_advisory_lock 全局串行，
+  # 不是各自并发。每张卡同时只会有一个模型在推理。
+  worker-inpaint:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.model
+      args:
+        MODEL_DEPS: "simple-lama-inpainting"
+    command: ["python", "-m", "app.worker", "--stages", "inpaint"]
+    environment:
+      PHOTO_DB_URL: postgresql://photo:photo@db:5432/photo
+      PHOTO_DATA: /data
+    volumes:
+      - artifacts:/data
+      - ./weights:/app/weights:ro
+    depends_on: [api]
+    deploy: &gpu
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+
+  worker-color:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.model
+      args:
+        MODEL_DEPS: "modelscope"
+    command: ["python", "-m", "app.worker", "--stages", "colorize"]
+    environment:
+      PHOTO_DB_URL: postgresql://photo:photo@db:5432/photo
+      PHOTO_DATA: /data
+    volumes:
+      - artifacts:/data
+      - ./weights:/app/weights:ro
+    depends_on: [api]
+    deploy: *gpu
+
+  worker-sr:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.model
+      args:
+        MODEL_DEPS: "basicsr realesrgan"
+    command: ["python", "-m", "app.worker", "--stages", "sr"]
+    environment:
+      PHOTO_DB_URL: postgresql://photo:photo@db:5432/photo
+      PHOTO_DATA: /data
+    volumes:
+      - artifacts:/data
+      - ./weights:/app/weights:ro
+    depends_on: [api]
+    deploy: *gpu
+
+  worker-face:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.model
+      args:
+        MODEL_DEPS: "gfpgan facexlib"
+    command: ["python", "-m", "app.worker", "--stages", "face"]
+    environment:
+      PHOTO_DB_URL: postgresql://photo:photo@db:5432/photo
+      PHOTO_DATA: /data
+    volumes:
+      - artifacts:/data
+      - ./weights:/app/weights:ro
+    depends_on: [api]
+    deploy: *gpu
+
+  web:
+    image: nginx:1.27-alpine
+    volumes:
+      - ./frontend/dist:/usr/share/nginx/html:ro
+      - ./docker/nginx.conf:/etc/nginx/conf.d/default.conf:ro
+    ports:
+      - "5173:80"
+    depends_on:
+      - api
+
+volumes:
+  pgdata:
+  artifacts:

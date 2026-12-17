@@ -1,0 +1,288 @@
+{
+  "config": {
+    "max_side": 480,
+    "sym_point": 0.5,
+    "min_pass": 0.55,
+    "min_sym": 0.72,
+    "min_run": 0.15
+  },
+  "overall": {
+    "pos_hit": 3,
+    "pos_total": 16,
+    "pos_hit_rate": 0.188,
+    "pos_cands": 5,
+    "neg_fp_img": 1,
+    "neg_total": 11,
+    "neg_fp_img_rate": 0.091,
+    "neg_fp_pix_max_pct": 2.642,
+    "neg_fp_pix_mean_pct": 0.24,
+    "over_0.5pct": true
+  },
+  "rows": [
+    {
+      "name": "before",
+      "group": "pos_old",
+      "n": 2,
+      "mask_ratio_pct": 11.651,
+      "best": {
+        "span": 336.0,
+        "span_ratio": 0.994,
+        "straight_rms": 1.69,
+        "pass_ratio": 0.861,
+        "run_ratio": 0.518,
+        "sym": 0.935,
+        "contrast": 30.1,
+        "sat": 0.0,
+        "points": [
+          [
+            326,
+            299
+          ],
+          [
+            34,
+            467
+          ]
+        ]
+      }
+    },
+    {
+      "name": "crack_school",
+      "group": "pos_old",
+      "n": 1,
+      "mask_ratio_pct": 2.235,
+      "best": {
+        "span": 122.0,
+        "span_ratio": 0.337,
+        "straight_rms": 1.95,
+        "pass_ratio": 0.729,
+        "run_ratio": 0.356,
+        "sym": 0.796,
+        "contrast": 76.6,
+        "sat": 0.05,
+        "points": [
+          [
+            16,
+            375
+          ],
+          [
+            99,
+            464
+          ]
+        ]
+      }
+    },
+    {
+      "name": "crack_lindt",
+      "group": "pos_old",
+      "n": 0,
+      "mask_ratio_pct": 0.0,
+      "best": null
+    },
+    {
+      "name": "crack_paphian",
+      "group": "pos_old",
+      "n": 0,
+      "mask_ratio_pct": 0.0,
+      "best": null
+    },
+    {
+      "name": "crack_plate",
+      "group": "pos_old",
+      "n": 0,
+      "mask_ratio_pct": 0.0,
+      "best": null
+    },
+    {
+      "name": "crack_acsinte",
+      "group": "pos_old",
+      "n": 0,
+      "mask_ratio_pct": 0.0,
+      "best": null
+    },
+    {
+      "name": "slv_cr001027",
+      "group": "pos_new",
+      "n": 0,
+      "mask_ratio_pct": 0.0,
+      "best": null
+    },
+    {
+      "name": "slv_cr004188",
+      "group": "pos_new",
+      "n": 0,
+      "mask_ratio_pct": 0.0,
+      "best": null
+    },
+    {
+      "name": "slv_cr004221",
+      "group": "pos_new",
+      "n": 0,
+      "mask_ratio_pct": 0.0,
+      "best": null
+    },
+    {
+      "name": "slv_cr004230",
+      "group": "pos_new",
+      "n": 0,
+      "mask_ratio_pct": 0.0,
+      "best": null
+    },
+    {
+      "name": "slv_cr004249",
+      "group": "pos_new",
+      "n": 0,
+      "mask_ratio_pct": 0.0,
+      "best": null
+    },
+    {
+      "name": "slv_cr004259",
+      "group": "pos_new",
+      "n": 0,
+      "mask_ratio_pct": 0.0,
+      "best": null
+    },
+    {
+      "name": "slv_cr004266",
+      "group": "pos_new",
+      "n": 0,
+      "mask_ratio_pct": 0.0,
+      "best": null
+    },
+    {
+      "name": "slv_cr004271",
+      "group": "pos_new",
+      "n": 0,
+      "mask_ratio_pct": 0.0,
+      "best": null
+    },
+    {
+      "name": "slv_cr004272",
+      "group": "pos_new",
+      "n": 0,
+      "mask_ratio_pct": 0.0,
+      "best": null
+    },
+    {
+      "name": "rct_bibelots_crack",
+      "group": "pos_new",
+      "n": 2,
+      "mask_ratio_pct": 9.587,
+      "best": {
+        "span": 166.0,
+        "span_ratio": 0.449,
+        "straight_rms": 0.8,
+        "pass_ratio": 0.938,
+        "run_ratio": 0.79,
+        "sym": 0.954,
+        "contrast": 55.8,
+        "sat": 0.0,
+        "points": [
+          [
+            232,
+            214
+          ],
+          [
+            320,
+            354
+          ]
+        ]
+      }
+    },
+    {
+      "name": "vilma",
+      "group": "neg",
+      "n": 0,
+      "mask_ratio_pct": 0.0,
+      "best": null
+    },
+    {
+      "name": "hessling",
+      "group": "neg",
+      "n": 0,
+      "mask_ratio_pct": 0.0,
+      "best": null
+    },
+    {
+      "name": "t1",
+      "group": "neg",
+      "n": 0,
+      "mask_ratio_pct": 0.0,
+      "best": null
+    },
+    {
+      "name": "c1",
+      "group": "neg",
+      "n": 0,
+      "mask_ratio_pct": 0.0,
+      "best": null
+    },
+    {
+      "name": "c2",
+      "group": "neg",
+      "n": 0,
+      "mask_ratio_pct": 0.0,
+      "best": null
+    },
+    {
+      "name": "c3",
+      "group": "neg",
+      "n": 0,
+      "mask_ratio_pct": 0.0,
+      "best": null
+    },
+    {
+      "name": "c4",
+      "group": "neg",
+      "n": 0,
+      "mask_ratio_pct": 0.0,
+      "best": null
+    },
+    {
+      "name": "c5",
+      "group": "neg",
+      "n": 0,
+      "mask_ratio_pct": 0.0,
+      "best": null
+    },
+    {
+      "name": "c6",
+      "group": "neg",
+      "n": 0,
+      "mask_ratio_pct": 0.0,
+      "best": null
+    },
+    {
+      "name": "old",
+      "group": "neg",
+      "n": 0,
+      "mask_ratio_pct": 0.0,
+      "best": null
+    },
+    {
+      "name": "old_1024",
+      "group": "neg",
+      "n": 1,
+      "mask_ratio_pct": 2.642,
+      "best": {
+        "span": 164.0,
+        "span_ratio": 0.342,
+        "straight_rms": 1.32,
+        "pass_ratio": 0.747,
+        "run_ratio": 0.367,
+        "sym": 0.757,
+        "contrast": 24.8,
+        "sat": 0.059,
+        "points": [
+          [
+            178,
+            22
+          ],
+          [
+            45,
+            119
+          ]
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.venv-real/
+.pytest_cache/
+
+# Node
+node_modules/
+dist/
+
+# Datasets & large model weights (kept out of this repo)
+/data/
+/01-bw-photo-colorization/data/
+/02-cifar10-classifier/data/
+/03-photo-restoration/data/
+weights/
+/03-photo-restoration/weights/
+*.pth
+*.pt
+
+# Logs & runtime dirs
+*.log
+demo_cache/
+demo_logs/
+hard_examples/

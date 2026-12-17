@@ -1,0 +1,67 @@
+{
+  "checkpoint": "outputs_kd\\best_model.pth",
+  "params_m": 0.69,
+  "size_mb": {
+    "pt_fp32": 2.8,
+    "onnx_fp32": 2.78,
+    "onnx_int8": 0.75
+  },
+  "ort_torch_agreement": 1.0,
+  "accuracy_holdout": {
+    "fp32": {
+      "acc": 0.933,
+      "ci95": [
+        0.9276,
+        0.938
+      ]
+    },
+    "int8": {
+      "acc": 0.9312,
+      "ci95": [
+        0.9258,
+        0.9363
+      ]
+    }
+  },
+  "latency": {
+    "fp32": {
+      "bs1": {
+        "mean_ms": 0.52,
+        "p50_ms": 0.47,
+        "p99_ms": 1.32,
+        "batch": 1
+      },
+      "bs32": {
+        "mean_ms": 11.07,
+        "p50_ms": 11.04,
+        "p99_ms": 12.27,
+        "batch": 32
+      }
+    },
+    "int8": {
+      "bs1": {
+        "mean_ms": 0.43,
+        "p50_ms": 0.39,
+        "p99_ms": 1.33,
+        "batch": 1
+      },
+      "bs32": {
+        "mean_ms": 7.81,
+        "p50_ms": 7.79,
+        "p99_ms": 8.88,
+        "batch": 32
+      }
+    }
+  },
+  "torch_gpu": {
+    "bs1": {
+      "mean_ms": 2.7,
+      "p99_ms": 8.28
+    },
+    "bs32": {
+      "mean_ms": 2.14,
+      "p99_ms": 8.83
+    }
+  },
+  "compression_ratio": 3.71
+}

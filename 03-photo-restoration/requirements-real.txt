@@ -1,0 +1,34 @@
+# 真实模型环境（与 stub 基础环境隔离，安装顺序见 scripts/setup_real_venv.ps1）
+# 已在 Python 3.13 / Windows CPU 上验证；GPU 部署在 Docker 内按一模型一镜像隔离。
+#
+# 基础运行时
+torch==2.9.1
+torchvision==0.24.1
+fastapi==0.168.1
+uvicorn[standard]==0.57.0
+python-multipart==0.0.34
+pydantic==2.14.4
+opencv-python-headless==5.1.0.95
+pillow==13.0.0
+numpy==2.5.5
+httpx==0.29.0
+pytest==9.2.0
+
+# 模型栈（basicsr 1.4.2 用 third_party 下打过补丁的 sdist 安装）
+gfpgan==1.3.8
+realesrgan==0.3.0
+facexlib==0.3.0
+modelscope==1.40.3
+datasets==5.2.0
+timm==1.0.32
+addict==2.4.0
+lmdb==3.0.0
+simplejson==4.3.0
+sortedcontainers==2.4.0
+einops==0.8.2
+scikit-image==0.26.0
+scipy==1.18.1
+PyYAML==6.0.5
+tqdm==4.70.1
+future
+yapf

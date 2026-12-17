@@ -1,0 +1,10 @@
+{
+  "teacher": "outputs_v5\\best_model.pth",
+  "student": "WRN-16-2",
+  "params_m": 0.692,
+  "temperature": 4.0,
+  "alpha_hard": 0.3,
+  "epochs": 80,
+  "best_val_acc": 0.936,
+  "best_epoch": 80
+}
