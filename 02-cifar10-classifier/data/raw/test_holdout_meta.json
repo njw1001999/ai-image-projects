@@ -1,0 +1,18 @@
+{
+  "total_test": 10000,
+  "excluded_val": 1000,
+  "holdout": 9000,
+  "per_class": {
+    "airplane": 900,
+    "automobile": 900,
+    "bird": 900,
+    "cat": 900,
+    "deer": 900,
+    "dog": 900,
+    "frog": 900,
+    "horse": 900,
+    "ship": 900,
+    "truck": 900
+  },
+  "source": "official cifar-10 test_batch minus packaged val images (pixel-hash match)"
+}
