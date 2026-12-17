@@ -1,0 +1,72 @@
+{
+  "note": "GitHub 单文件上限 100 MiB：以下大文件被拆分为 .part-aa/.part-ab... 分片。克隆仓库后运行 python tools/restore_large_files.py 合并还原并校验 SHA-256。",
+  "chunk_bytes": 94371840,
+  "files": [
+    {
+      "path": "02-cifar10-classifier/data/cifar10_full/cache.npz",
+      "size": 157080998,
+      "sha256": "6c310adf4d903afbe6fdcaab8188fea94be1bebccc175986e6a070b667b49a06",
+      "parts": [
+        "cache.npz.part-aa",
+        "cache.npz.part-ab"
+      ]
+    },
+    {
+      "path": "02-cifar10-classifier/data/raw/cifar-10-python.tar.gz",
+      "size": 170498071,
+      "sha256": "6d958be074577803d12ecdefd02955f39262c83c16fe9348329d7fe0b5c001ce",
+      "parts": [
+        "cifar-10-python.tar.gz.part-aa",
+        "cifar-10-python.tar.gz.part-ab"
+      ]
+    },
+    {
+      "path": "02-cifar10-classifier/legacy-transfer-learning/data/cifar-10-python.tar.gz",
+      "size": 170498071,
+      "sha256": "6d958be074577803d12ecdefd02955f39262c83c16fe9348329d7fe0b5c001ce",
+      "parts": [
+        "cifar-10-python.tar.gz.part-aa",
+        "cifar-10-python.tar.gz.part-ab"
+      ]
+    },
+    {
+      "path": "02-cifar10-classifier/legacy-transfer-learning/outputs_cnt/convnext_tiny/best.pt",
+      "size": 111357663,
+      "sha256": "76d1fe5cfb7fb9b7471d77f3d9d2de0bbad742000e9c6e315f20eda2fc6bae95",
+      "parts": [
+        "best.pt.part-aa",
+        "best.pt.part-ab"
+      ]
+    },
+    {
+      "path": "03-photo-restoration/gfpgan/weights/detection_Resnet50_Final.pth",
+      "size": 109497761,
+      "sha256": "6d1de9c2944f2ccddca5f5e010ea5ae64a39845a86311af6fdf30841b0a5a16d",
+      "parts": [
+        "detection_Resnet50_Final.pth.part-aa",
+        "detection_Resnet50_Final.pth.part-ab"
+      ]
+    },
+    {
+      "path": "03-photo-restoration/weights/GFPGANv1.4.pth",
+      "size": 348632874,
+      "sha256": "e2cd4703ab14f4d01fd1383a8a8b266f9a5833dacee8e6a79d3bf21a1b6be5ad",
+      "parts": [
+        "GFPGANv1.4.pth.part-aa",
+        "GFPGANv1.4.pth.part-ab",
+        "GFPGANv1.4.pth.part-ac",
+        "GFPGANv1.4.pth.part-ad"
+      ]
+    },
+    {
+      "path": "03-photo-restoration/weights/lama.pt",
+      "size": 205803670,
+      "sha256": "7ba7aa7ac37a4d41fdbbeba3a2af7ead18058552997e3a3cd1a3b2210c9e6b4c",
+      "parts": [
+        "lama.pt.part-aa",
+        "lama.pt.part-ab",
+        "lama.pt.part-ac"
+      ]
+    }
+  ]
+}

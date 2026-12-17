@@ -1,26 +1,15 @@
-# Python
-__pycache__/
-*.py[cod]
+# 运行环境（体积大且与平台相关，按各项目 README 重建）
 .venv/
 .venv-real/
+__pycache__/
+*.py[cod]
 .pytest_cache/
-
-# Node
 node_modules/
-dist/
 
-# Datasets & large model weights (kept out of this repo)
-/data/
-/01-bw-photo-colorization/data/
-/02-cifar10-classifier/data/
-/03-photo-restoration/data/
-weights/
-/03-photo-restoration/weights/
-*.pth
-*.pt
-
-# Logs & runtime dirs
+# 运行期缓存 / 状态 / 日志（程序启动后自动生成）
+03-photo-restoration/data/artifacts/
+03-photo-restoration/data/app.db*
+02-cifar10-classifier/demo_cache/
+02-cifar10-classifier/demo_logs/
+02-cifar10-classifier/hard_examples/
 *.log
-demo_cache/
-demo_logs/
-hard_examples/

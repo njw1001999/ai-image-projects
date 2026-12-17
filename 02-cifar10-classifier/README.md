@@ -2,6 +2,8 @@
 
 自建 WideResNet（无预训练）+ 强增强 + MixUp/CutMix + EMA + 早停；含无偏留出集评测、置信区间与噪声判读、错例分析，以及带低置信复核、Grad-CAM 三态、难例回流、缓存与漂移监控的演示页。
 
+> **仓库说明**：本目录已包含完整数据（`data/`）、各版本权重（`outputs*/` 的 `.pth` / `.onnx`）、5 个交付 zip 以及早期迁移学习版本（`legacy-transfer-learning/`）。首次克隆后请先在仓库根目录运行 `python tools/restore_large_files.py` 还原 3 个被拆分的大文件（`data/cifar10_full/cache.npz`、`data/raw/cifar-10-python.tar.gz`、`legacy-transfer-learning/...`），再按下方命令直接运行。
+
 > **口径**：正式交付 = 10,000 张训练 / 1,000 张验证选模 / 9,000 张留出集只评一次。50k 与部署实验在报告附录，不混入本页主指标。
 
 ## 结果（课程口径）

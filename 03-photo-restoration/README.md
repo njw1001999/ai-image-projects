@@ -3,6 +3,8 @@
 分阶段流水线：LaMa 缺陷修复 → DDColor 语义上色 → Real-ESRGAN 仅超分亮度 → GFPGAN 人脸结构残差 → LAB 后处理。
 前端 Vue3（对比滑块 / 画笔掩码 / 点选上色），后端 FastAPI + PostgreSQL 状态机，单卡全局串行，内容寻址缓存让 hint 走秒级路径。
 
+> **仓库说明**：本目录已包含真实权重（`weights/`、`gfpgan/weights/`，大文件为 `.part-*` 分片）、测试样例（`data/demo/`）、完整评测结果与过程效果图。首次克隆后请先在仓库根目录运行 `python tools/restore_large_files.py` 还原拆分的大文件；stub 模式无需权重、安装依赖后即可直接运行。DDColor 权重（约 870 MB）由 modelscope 首次运行时自动下载到 `~/.cache/modelscope`。
+
 ## 1. 为什么这样拆
 
 核心是把「一次性重活」和「可反复微调的轻活」分开：
