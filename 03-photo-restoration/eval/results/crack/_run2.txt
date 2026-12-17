@@ -1,0 +1,28 @@
+== 正样本（带裂纹）==
+before.png             n=1 mask_ratio=1.46%
+    #0 span=504px (103%短边) rms=2.28 pass=0.87 run=0.52 sym=0.93 con=45.1 sat=0.0 pts=[[475, 430], [38, 681]]
+crack_acsinte.jpg      n=0 mask_ratio=0.00%
+crack_lindt.jpg        n=0 mask_ratio=0.00%
+crack_paphian.jpg      n=0 mask_ratio=0.00%
+crack_plate.jpg        n=0 mask_ratio=0.00%
+crack_school.jpg       n=6 mask_ratio=2.99%
+    #0 span=314px (53%短边) rms=2.23 pass=0.85 run=0.17 sym=0.81 con=31.7 sat=0.058 pts=[[574, 459], [501, 764]]
+    #1 span=332px (56%短边) rms=2.08 pass=0.85 run=0.18 sym=0.85 con=23.4 sat=0.076 pts=[[574, 482], [404, 767]]
+    #2 span=246px (42%短边) rms=2.19 pass=0.84 run=0.21 sym=0.82 con=45.6 sat=0.036 pts=[[575, 519], [560, 765]]
+    #3 span=276px (47%短边) rms=2.37 pass=0.83 run=0.23 sym=0.80 con=37.7 sat=0.047 pts=[[574, 493], [524, 765]]
+    #4 span=208px (35%短边) rms=2.46 pass=0.82 run=0.25 sym=0.78 con=48.6 sat=0.038 pts=[[574, 557], [572, 765]]
+    #5 span=260px (44%短边) rms=2.10 pass=0.80 run=0.16 sym=0.85 con=44.8 sat=0.039 pts=[[575, 506], [551, 765]]
+
+== 负样本（无裂纹）==
+vilma.jpg              n=0 mask_ratio=0.00%
+hessling.jpg           n=0 mask_ratio=0.00%
+t1.jpg                 n=0 mask_ratio=0.00%
+c1.jpg                 n=0 mask_ratio=0.00%
+c2.jpg                 n=0 mask_ratio=0.00%
+c3.jpg                 n=0 mask_ratio=0.00%
+c4.jpg                 n=0 mask_ratio=0.00%
+c5.jpg                 n=0 mask_ratio=0.00%
+c6.jpg                 n=0 mask_ratio=0.00%
+
+FP rate (负样本被标像素占比): max=0.000%  mean=0.000%  (阈值 0.5%)
+over_0.5pct: False

@@ -1,0 +1,79 @@
+== 正样本（带裂纹）==
+before.png             n=0 mask_ratio=0.00%
+crack_acsinte.jpg      n=0 mask_ratio=0.00%
+crack_lindt.jpg        n=0 mask_ratio=0.00%
+crack_paphian.jpg      n=9 mask_ratio=8.35%
+    #0 span=852px (114%短边) rms=2.31 pass=0.73 con=13.3 sat=0.119 pts=[[711, 296], [707, 1080]]
+    #1 span=1084px (144%短边) rms=2.31 pass=0.72 con=35.2 sat=0.129 pts=[[98, 53], [99, 1051]]
+    #2 span=1104px (147%短边) rms=2.31 pass=0.71 con=32.7 sat=0.084 pts=[[375, 54], [365, 1070]]
+    #3 span=965px (128%短边) rms=2.31 pass=0.64 con=23.7 sat=0.108 pts=[[676, 189], [641, 1076]]
+    #4 span=1104px (147%短边) rms=2.31 pass=0.63 con=53.6 sat=0.097 pts=[[709, 54], [692, 1070]]
+    #5 span=1060px (141%短边) rms=2.31 pass=0.63 con=28.3 sat=0.099 pts=[[679, 97], [637, 1072]]
+    #6 span=684px (91%短边) rms=2.31 pass=0.61 con=27.5 sat=0.096 pts=[[661, 458], [629, 1087]]
+    #7 span=1103px (147%短边) rms=2.31 pass=0.60 con=18.4 sat=0.144 pts=[[684, 55], [666, 1070]]
+    #8 span=934px (124%短边) rms=2.31 pass=0.59 con=23.1 sat=0.097 pts=[[659, 220], [598, 1077]]
+crack_plate.jpg        n=1 mask_ratio=0.54%
+    #0 span=471px (62%短边) rms=2.33 pass=0.56 con=30.6 sat=0.0 pts=[[974, 269], [886, 693]]
+crack_school.jpg       n=33 mask_ratio=26.02%
+    #0 span=434px (73%短边) rms=2.22 pass=0.74 con=13.6 sat=0.107 pts=[[22, 480], [304, 762]]
+    #1 span=297px (50%短边) rms=2.28 pass=0.71 con=9.7 sat=0.133 pts=[[382, 18], [574, 212]]
+    #2 span=283px (48%短边) rms=2.32 pass=0.70 con=9.2 sat=0.133 pts=[[394, 16], [576, 202]]
+    #3 span=450px (76%短边) rms=2.23 pass=0.69 con=15.7 sat=0.105 pts=[[21, 470], [314, 763]]
+    #4 span=259px (44%短边) rms=2.37 pass=0.69 con=10.4 sat=0.14 pts=[[406, 16], [575, 184]]
+    #5 span=233px (39%短边) rms=2.45 pass=0.68 con=11.9 sat=0.136 pts=[[426, 16], [577, 168]]
+    #6 span=343px (58%短边) rms=2.25 pass=0.66 con=8.8 sat=0.127 pts=[[351, 18], [574, 241]]
+    #7 span=382px (65%短边) rms=2.24 pass=0.66 con=15.7 sat=0.104 pts=[[18, 515], [267, 764]]
+    #8 span=469px (79%短边) rms=2.22 pass=0.66 con=16.4 sat=0.105 pts=[[22, 457], [327, 762]]
+    #9 span=393px (66%短边) rms=2.22 pass=0.65 con=19.2 sat=0.104 pts=[[20, 508], [276, 764]]
+    #10 span=491px (83%短边) rms=2.35 pass=0.64 con=15.2 sat=0.102 pts=[[22, 443], [343, 762]]
+    #11 span=537px (91%短边) rms=2.23 pass=0.64 con=18.2 sat=0.095 pts=[[23, 411], [372, 760]]
+    #12 span=406px (69%短边) rms=2.46 pass=0.64 con=15.4 sat=0.107 pts=[[19, 500], [283, 764]]
+    #13 span=509px (86%短边) rms=2.25 pass=0.63 con=18.0 sat=0.098 pts=[[25, 430], [356, 761]]
+    #14 span=369px (62%短边) rms=2.25 pass=0.62 con=8.1 sat=0.13 pts=[[333, 19], [573, 259]]
+    #15 span=320px (54%短边) rms=2.44 pass=0.62 con=14.0 sat=0.103 pts=[[16, 559], [224, 767]]
+    #16 span=207px (35%短边) rms=2.23 pass=0.61 con=41.8 sat=0.069 pts=[[14, 635], [149, 770]]
+    #17 span=556px (94%短边) rms=2.23 pass=0.61 con=15.8 sat=0.092 pts=[[23, 397], [385, 759]]
+    #18 span=711px (120%短边) rms=2.24 pass=0.60 con=13.4 sat=0.086 pts=[[99, 32], [561, 494]]
+    #19 span=351px (59%短边) rms=2.24 pass=0.60 con=14.1 sat=0.105 pts=[[17, 537], [246, 766]]
+    #20 span=610px (103%短边) rms=2.44 pass=0.60 con=15.7 sat=0.099 pts=[[169, 31], [566, 428]]
+    #21 span=317px (54%短边) rms=2.25 pass=0.60 con=9.6 sat=0.129 pts=[[367, 17], [573, 224]]
+    #22 span=558px (94%短边) rms=2.24 pass=0.59 con=13.3 sat=0.102 pts=[[204, 25], [567, 388]]
+    #23 span=663px (112%短边) rms=2.44 pass=0.59 con=15.5 sat=0.092 pts=[[134, 31], [565, 463]]
+    #24 span=503px (85%短边) rms=2.30 pass=0.59 con=15.4 sat=0.094 pts=[[27, 484], [397, 762]]
+    #25 span=856px (145%短边) rms=2.30 pass=0.58 con=19.9 sat=0.089 pts=[[565, 42], [207, 744]]
+    #26 span=688px (116%短边) rms=2.24 pass=0.58 con=14.8 sat=0.091 pts=[[116, 30], [564, 477]]
+    #27 span=290px (49%短边) rms=2.24 pass=0.58 con=14.5 sat=0.105 pts=[[16, 578], [205, 767]]
+    #28 span=629px (106%短边) rms=2.23 pass=0.58 con=15.1 sat=0.095 pts=[[155, 27], [565, 437]]
+    #29 span=647px (109%短边) rms=2.23 pass=0.58 con=15.1 sat=0.09 pts=[[144, 29], [565, 450]]
+    #30 span=570px (96%短边) rms=2.42 pass=0.57 con=16.2 sat=0.095 pts=[[26, 389], [397, 760]]
+    #31 span=745px (126%短边) rms=2.43 pass=0.57 con=13.5 sat=0.082 pts=[[78, 28], [563, 513]]
+    #32 span=272px (46%短边) rms=2.25 pass=0.57 con=17.7 sat=0.107 pts=[[15, 591], [192, 768]]
+
+== 负样本（无裂纹）==
+vilma.jpg              n=5 mask_ratio=2.60%  <-- FP
+    #0 span=272px (39%短边) rms=2.20 pass=0.69 con=5.3 sat=0.019 pts=[[14, 650], [15, 900]]
+    #1 span=247px (35%短边) rms=2.04 pass=0.62 con=9.1 sat=0.03 pts=[[45, 674], [50, 901]]
+    #2 span=340px (49%短边) rms=2.39 pass=0.57 con=8.6 sat=0.029 pts=[[35, 585], [48, 898]]
+    #3 span=669px (96%短边) rms=2.30 pass=0.56 con=7.3 sat=0.227 pts=[[652, 35], [37, 39]]
+    #4 span=432px (62%短边) rms=2.22 pass=0.56 con=21.6 sat=0.093 pts=[[544, 27], [561, 424]]
+hessling.jpg           n=0 mask_ratio=0.00%
+t1.jpg                 n=2 mask_ratio=2.51%  <-- FP
+    #0 span=779px (145%短边) rms=2.28 pass=0.72 con=3.5 sat=0.346 pts=[[16, 41], [16, 758]]
+    #1 span=461px (86%短边) rms=2.32 pass=0.60 con=9.6 sat=0.372 pts=[[218, 347], [200, 771]]
+c1.jpg                 n=0 mask_ratio=0.00%
+c2.jpg                 n=4 mask_ratio=1.67%  <-- FP
+    #0 span=275px (41%短边) rms=1.99 pass=0.60 con=9.0 sat=0.185 pts=[[278, 383], [484, 529]]
+    #1 span=518px (78%短边) rms=1.63 pass=0.59 con=10.2 sat=0.247 pts=[[197, 23], [534, 360]]
+    #2 span=213px (32%短边) rms=2.32 pass=0.58 con=6.1 sat=0.15 pts=[[258, 418], [422, 525]]
+    #3 span=236px (35%短边) rms=2.24 pass=0.57 con=33.2 sat=0.347 pts=[[193, 965], [173, 748]]
+c3.jpg                 n=0 mask_ratio=0.00%
+c4.jpg                 n=0 mask_ratio=0.00%
+c5.jpg                 n=0 mask_ratio=0.00%
+c6.jpg                 n=4 mask_ratio=4.72%  <-- FP
+    #0 span=351px (88%短边) rms=2.30 pass=0.64 con=20.4 sat=0.434 pts=[[221, 252], [222, 575]]
+    #1 span=354px (88%短边) rms=2.29 pass=0.63 con=21.1 sat=0.422 pts=[[220, 249], [213, 575]]
+    #2 span=329px (82%短边) rms=2.32 pass=0.60 con=23.6 sat=0.482 pts=[[207, 273], [198, 576]]
+    #3 span=355px (89%短边) rms=2.31 pass=0.57 con=13.2 sat=0.444 pts=[[147, 249], [131, 575]]
+
+FP rate (负样本被标像素占比): max=4.717%  mean=1.277%  (阈值 0.5%)
+over_0.5pct: True
